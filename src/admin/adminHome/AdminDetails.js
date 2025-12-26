@@ -138,4 +138,5 @@ export default function AdminDetails({ user }) {
       />
     </motion.div>
   );
+  
 }
